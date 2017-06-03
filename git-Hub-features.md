@@ -1,4 +1,4 @@
-                    **GitHub featutes**
+                    **GitHub features**
 
 
 1. GitHub Organizations and Teams..
