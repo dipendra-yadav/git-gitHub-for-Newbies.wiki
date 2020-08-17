@@ -41,27 +41,37 @@ Git is realiable,secure,economical
 
 
              Git work flow/Operations and commands with  Powershell
-1. git init                                 // to create a  Local Repository_
-1. git add remote origin "github-url"       //sync Local  to cloud_
-1. git pull origin master                   //pulling _
-1. git status                            _
-1. git add   "file-Name.extension"          //indexing/staging(ready to commit)_
-1. git  commit -m " some Relevant message"  //commit to Local repo_
+
+````java
+git init                                 // to create a  Local Repository
+git add remote origin "github-url"       //sync Local  to cloud
+git pull origin master                   //pulling
+git status                            
+git add   "file-Name.extension"          //indexing/staging(ready to commit)
+git  commit -m " some Relevant message"  //commit to Local repo
   
   
 
-1. git add -A                              // adding many file to  staging_
-1. git commit -a                           //committing multiple file all at once_
-1. git log                                 //see the logs_
+git add -A                              // adding many file to  staging_
+git commit -a                           //committing multiple file all at once
+git log                                 //see the logs
 
-
- **Parallel development**
-1.  git branch   "branchName"               //create branch
-1.  git checkout "branchName"               //switch to branch
-1.  git checkout  master                    
-1.  git merge    "branchName"              //to merge a branch we need to come up to Master first
+````
 
 
 
-   
-@Deependra
+
+Parallel development
+***
+
+
+````java
+
+ git branch   "branchName"               //create branch
+ git checkout "branchName"               //switch to branch
+ git checkout  master                    
+ git merge    "branchName"              //to merge a branch we need to come up to Master first
+````
+
+
+ @Deependra
