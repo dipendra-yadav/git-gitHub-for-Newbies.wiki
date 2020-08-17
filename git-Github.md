@@ -1,16 +1,11 @@
-                       Welcome to the git-gitHib-for-Newbies :)
-***
+# Welcome to the git-gitHub-for-Newbies
+### Agenda
 
-
-
-     **Agenda**
-
-
-*    _Version control- what and why?_
-*    _version control Tools_
-*    _Github and Git_
-*    _Git features_
-*    _Git operations and commands_
+### Version control- what and why?
+* version control Tools
+* Github and Git
+* Git features
+* Git operations and commands
 
 Version control system  avails collobaration,provides you a shared workspace,we can visualize everyone’s work Properly,We can get notification who has contributed what,so as a result our project will always  evolve as a whole,because there won’t be much conflict..
 
@@ -40,7 +35,8 @@ Git is open source
 Git is realiable,secure,economical
 
 
-             Git work flow/Operations and commands with  Powershell
+
+### Git work flow/Operations and commands with  Powershell
 
 ````java
 git init                                 // to create a  Local Repository
@@ -61,8 +57,7 @@ git log                                 //see the logs
 
 
 
-Parallel development
-***
+### Parallel development
 
 
 ````java
