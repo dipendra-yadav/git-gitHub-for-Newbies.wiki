@@ -60,5 +60,8 @@ Git is realiable,secure,economical
 1.  git checkout "branchName"               //switch to branch
 1.  git checkout  master                    
 1.  git merge    "branchName"              //to merge a branch we need to come up to Master first
+
+
+
    
 @Deependra
