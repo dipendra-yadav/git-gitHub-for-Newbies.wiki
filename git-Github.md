@@ -51,6 +51,7 @@ git  commit -m " some Relevant message"  //commit to Local repo
 git add -A                              // adding many file to  staging_
 git commit -a                           //committing multiple file all at once
 git log                                 //see the logs
+git remote -v                           //remote repository Names
 
 ````
 
