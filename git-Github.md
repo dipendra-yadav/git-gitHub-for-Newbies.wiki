@@ -40,7 +40,7 @@ Git is realiable,secure,economical
 
 ````java
 git init                                 // to create a  Local Repository
-git add remote origin "github-url"       //sync Local  to cloud
+git remote add origin "github-url"       //sync Local  to cloud
 git pull origin master                   //pulling
 git status                            
 git add   "file-Name.extension"          //indexing/staging(ready to commit)
