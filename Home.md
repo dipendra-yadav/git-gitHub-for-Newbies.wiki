@@ -1,1 +1,1 @@
-Welcome to the git-gitHib-for-Newbies 
+Welcome to the git-gitHub-for-Newbies 
