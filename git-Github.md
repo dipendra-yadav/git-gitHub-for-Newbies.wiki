@@ -73,8 +73,8 @@ git remote -v                           //remote repository Names
 
 
 
-
-#sparse-checkout
+### sparse-checkout
+````java
 mkdir <repo>
 cd <repo>
 git init
@@ -82,5 +82,6 @@ git remote add -f origin <url> //https://github.com/eugenp/tutorials.git
 git sparse-checkout init
 git sparse-checkout set "core-java-modules/core-java-security"
 git pull origin master
+
 
  @Deependra
